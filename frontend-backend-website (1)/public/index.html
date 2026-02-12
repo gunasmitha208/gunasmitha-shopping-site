@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATELIER - Premium Lifestyle Store</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="/index.html" class="nav-logo">ATELIER</a>
+      <div class="nav-links">
+        <a href="/index.html" class="nav-link active">Shop</a>
+        <a href="/cart.html" class="nav-link">
+          Cart
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <a href="/admin.html" class="nav-link">Admin</a>
+        <a href="/auth.html" class="nav-link nav-auth" id="auth-link">Sign In</a>
+        <button class="btn btn-sm btn-outline" id="logout-btn" style="display:none;">Logout</button>
+      </div>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="/index.html" class="nav-link active">Shop</a>
+      <a href="/cart.html" class="nav-link">Cart</a>
+      <a href="/admin.html" class="nav-link">Admin</a>
+      <a href="/auth.html" class="nav-link" id="auth-link-mobile">Sign In</a>
+      <button class="btn btn-sm btn-outline" id="logout-btn-mobile" style="display:none;">Logout</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-image-wrapper">
+      <img src="/images/hero.jpg" alt="Premium lifestyle products" class="hero-image">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-subtitle">CURATED COLLECTION</p>
+      <h1 class="hero-title">Refined essentials<br>for modern living</h1>
+      <p class="hero-description">Discover our handpicked selection of premium accessories and lifestyle products crafted with intention.</p>
+      <a href="#products" class="btn btn-primary btn-lg">Shop Collection</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">OUR PRODUCTS</p>
+        <h2 class="section-title">Featured Collection</h2>
+      </div>
+      <div class="products-grid" id="products-grid">
+        <!-- Products loaded by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <h3 class="feature-title">Free Shipping</h3>
+          <p class="feature-text">Complimentary delivery on all orders over $75</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 class="feature-title">Quality Guarantee</h3>
+          <p class="feature-text">Every product is crafted with premium materials</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+          </div>
+          <h3 class="feature-title">Easy Returns</h3>
+          <p class="feature-text">30-day hassle-free return policy</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-logo">ATELIER</h3>
+          <p class="footer-text">Curating refined essentials for the modern individual since 2024.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Shop</h4>
+          <a href="#products" class="footer-link">All Products</a>
+          <a href="#" class="footer-link">New Arrivals</a>
+          <a href="#" class="footer-link">Best Sellers</a>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Support</h4>
+          <a href="#" class="footer-link">Contact Us</a>
+          <a href="#" class="footer-link">Shipping Info</a>
+          <a href="#" class="footer-link">Returns</a>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Newsletter</h4>
+          <p class="footer-text">Get 10% off your first order</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!')">
+            <input type="email" placeholder="Your email" class="newsletter-input" required>
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2024 ATELIER. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
